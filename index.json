@@ -9739,14 +9739,21 @@
     "shortcode": "DhVmsUCpRw3",
     "permalink": "https://www.instagram.com/reel/DhVmsUCpRw3/",
     "date": "2026-12-24",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
+    "category": "tutorial_ai",
+    "topic": "Claude e ChatGPT ti creano un gioco da tavolo personalizzato usando il prompt del Smanetta Avvento",
     "hook_text": "",
     "like_count": 118,
     "comments_count": 83,
-    "duration": 0,
-    "tags": [],
+    "duration": 41,
+    "tags": [
+      "claude",
+      "chatgpt",
+      "board-game",
+      "prompt",
+      "intelligenza-artificiale",
+      "smanettavvento"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/970806582_18130042600936961_1792476632016386723_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1OTMyMDgxMDA4Nzk4MDA4Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=nXTXsmH1jhAQ7kNvwFkcpzi&_nc_oc=AdqJT6otfHmbfW2thKzmP3KSO3wpQukw8MOdjyaAcYZbCSPjjxe_a_CMhIRxVaU491g&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQL1bSaOCS0JvEulqG6MJ-QVH0iN9kB6Grg9oLSoxN7CZYXyct-MXtEaecNIrQ5RX2vLC8MOAERs&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQb_o-0zoPWxGktAzX1QIftvowGb0vHQ_mvXF_89qVAdyg&oe=6B3D988C",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
