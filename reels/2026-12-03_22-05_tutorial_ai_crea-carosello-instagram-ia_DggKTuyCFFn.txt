@@ -1,0 +1,58 @@
+POST ID: 18001435287106922
+IG ID: 18001435287106922
+SHORTCODE: DggKTuyCFFn
+PERMALINK: https://www.instagram.com/reel/DggKTuyCFFn/
+DATA: 2026-12-03
+ORA: 22:05
+
+--- METRICHE ---
+LIKE: 155
+COMMENTI: 291
+DURATA VIDEO: 57 secondi
+CARATTERI CAPTION: 749
+HASHTAG: #smanettavvento #intelligenzaartificiale #claude #chatgpt #caroselli
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude, chatgpt, instagram-carousel, carousel-skill, intelligenza-artificiale, automazione
+TOPIC: Come usare la skill per creare caroselli Instagram con Claude o ChatGPT
+
+--- HOOK TESTUALE (dal frame) ---
+Giorno 3 di 25 Con questa skill ti farò gli stupendi con un semplice "prova questo crossfire"
+
+--- DESCRIZIONE VISIVA ---
+La griglia mostra un uomo in camicia blu e bianca che parla in camera facendo gesti con le mani. In alcuni fotogrammi sono visibili schermate di computer con interfacce di chat o terminali sullo sfondo, che non sono abbastanza nitide da essere distinte. In un frame sono inseriti screenshot di manifesti pubblicitari di aziende tecnologiche (Univention, Wix) e diagrammi schematici. I sottotitoli in basso mostrano frammenti di discorso come 'non vuoi', 'lo comunque', 'ti preoccupare'.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Univention, Wix
+
+--- CAPTION COMPLETA ---
+Ecco il link:
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti CAROSELLO ti mando direttamente il link)
+
+Ecco come prendere il tuo regalo:
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno e scopri la mia skill che fa creare i caroselli per Instagram a Claude o a ChatGPT, con la guida per installarla
+
+3 Torna ogni giorno fino a Natale, c'è un regalo nuovo ogni giorno
+
+Così ti basta chiedere un carosello su qualunque argomento e te lo crea già diviso in slide, coi tuoi colori. E risparmi una marea di tempo.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#smanettavvento #intelligenzaartificiale #claude #chatgpt #caroselli
+
+--- TRASCRIZIONE AUDIO ---
+È possibile creare un carosello per Instagram usando solo un semplice prompt? Ovviamente sì, e oggi vediamo come fare. Questo è il giorno 3 di 25 in cui ti regalo ogni giorno uno strumento da veri smanettoni. Benvenuti nello smanettavento! Infatti non so se lo sai, ma creare i caroselli a mano richiede una marea di tempo. La buona notizia però è che oggi tutto il lavoro può farlo tranquillamente l'intelligenza artificiale al posto nostro. Ci basta semplicemente questa skill. Adesso ti faccio vedere come usarla. Andiamo su Clodo, su CiaGPT e incolliamo semplicemente questo prompt. Non ti preoccupare, se commenti con questa parola te lo mando direttamente. Una volta fatto ti basterà semplicemente chiedere, guarda qua io gli ho semplicemente chiesto di crearmi un carosello sulle ultime notizie di intelligenza artificiale e lui in un attimo me l'ha creato. Sì sembra una follia ma è così ed è completamente gratuito e in questo modo ho risparmiato un sacco di tempo e tu se vuoi questa skill e non vuoi perderti nessun altro regalo dello smanettamento vai sulla pagina che ti ho messo in descrizione e ottieni questo e tutti gli altri regali. Io comunque sono Matteo Zampieri, il tuo smanettone di fiducia e noi ci vediamo domani.
