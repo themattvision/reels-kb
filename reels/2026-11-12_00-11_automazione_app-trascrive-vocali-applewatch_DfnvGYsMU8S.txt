@@ -1,0 +1,40 @@
+POST ID: 18374995588241153
+IG ID: 18374995588241153
+SHORTCODE: DfnvGYsMU8S
+PERMALINK: https://www.instagram.com/reel/DfnvGYsMU8S/
+DATA: 2026-11-12
+ORA: 00:11
+
+--- METRICHE ---
+LIKE: 57
+COMMENTI: 8
+DURATA VIDEO: 44 secondi
+CARATTERI CAPTION: 80
+HASHTAG: #applewatch #chatgpt
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: no
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: automazione
+TAG: apple-watch, chatgpt, intelligenza-artificiale, trascrizione-vocale, app-applewatch
+TOPIC: Scopri l'app per Apple Watch che trascrive la tua voce e ti permette di interagire con ChatGPT direttamente dal polso
+
+--- HOOK TESTUALE (dal frame) ---
+Quest'App ti permette di usare l'Intelligenza artificiale con l'Apple Watch
+
+--- DESCRIZIONE VISIVA ---
+La sequenza mostra una serie di piani ravvicinati di un polso con Apple Watch in stile Ultra (cinturino nero). Lo schermo del dispositivo mostra un'interfaccia di chat con sfondo nero e lucidi verdi/azzurri. L'utente interagisce con un assistente vocale toccando pulsanti e scorrendo la voce traslitterata. Si vedono schermate di messaggistica con testi in italiano (es. 'Ciò che vuoi dire'), icone di invio vocali e ascoltatura. Il display cambia tra modalità di scrittura testuale e di registrazione vocale attiva, con un microfono al centro dello schermo.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Apple Watch
+
+--- CAPTION COMPLETA ---
+Sì mi diverto a creare App per ottimizzare la mia vita 😵 
+
+#applewatch #chatgpt
+
+--- TRASCRIZIONE AUDIO ---
+Cioè stiamo scherzando? Cioè, pazzesco. Io faccio così, si blocca, io dico le cose e poi lui tipo me le trascrive ed è pronto per mandarle alla mia intelligenza artificiale. Cioè, ma stiamo scherzando? Stiamo scherzando? Qui vedo le mie chat. Cioè, ma stiamo scherzando? Qui tocco. Cioè... devastante. Devastante. Mamma mia, manda un messaggio a... vabbè, insomma, sti cazzi, devastante.
