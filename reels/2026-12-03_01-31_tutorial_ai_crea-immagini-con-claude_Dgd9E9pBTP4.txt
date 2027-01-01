@@ -1,0 +1,58 @@
+POST ID: 18149225203596716
+IG ID: 18149225203596716
+SHORTCODE: Dgd9E9pBTP4
+PERMALINK: https://www.instagram.com/reel/Dgd9E9pBTP4/
+DATA: 2026-12-03
+ORA: 01:31
+
+--- METRICHE ---
+LIKE: 0
+COMMENTI: 0
+DURATA VIDEO: 57 secondi
+CARATTERI CAPTION: 785
+HASHTAG: #smanettavvento #intelligenzaartificiale #claude #chatgpt #immaginiai
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude-sonnet-4-5, chatgpt, skill-claude, generazione-immagini, senza-abbonamenti
+TOPIC: Come usare la skill per Claude che genera immagini con ChatGPT senza abbonamenti
+
+--- HOOK TESTUALE (dal frame) ---
+[nessun testo rilevato]
+
+--- DESCRIZIONE VISIVA ---
+Il video è un tutorial tecnico a schermata divisa che combina una presentazione live-action con screenshot di un'interfaccia di sviluppo. La parte superiore mostra un uomo che parla in camera, mentre la parte inferiore mostra una consolle web titolata 'Forno Rosso' e la finestra di un IDE (probabilmente Cursor o VS Code). L'IDE mostra la chat con un assistente AI e una directory contenente file immagine (rosa_basica.png, rosa_avanzata.png). Nel mezzo del flusso c'è lo screenshot di una ricetta intitolata 'La pizza come la faceva nonna Rosa'.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Forno Rosso, Claude Sonnet 4.5, API ABONAMENTI
+
+--- CAPTION COMPLETA ---
+Ecco il link:
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti COMODO ti mando direttamente il link)
+
+Ecco come prendere il tuo regalo:
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno e scopri la mia skill che insegna a Claude a creare le immagini con ChatGPT, con la guida per installarla
+
+3 Torna ogni giorno fino a Natale, c'è un regalo nuovo ogni giorno
+
+Così Claude le immagini te le crea da solo: apre ChatGPT, le genera, le scarica e te le mette dove servono. Senza API (i codici a pagamento dei programmatori) e senza altri abbonamenti.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#smanettavvento #intelligenzaartificiale #claude #chatgpt #immaginiai
+
+--- TRASCRIZIONE AUDIO ---
+È possibile creare immagini con Claude senza pagare altri abbonamenti? Oggi vediamo come fare. Questo è il giorno 2 di 25 in cui ti regalo ogni giorno uno strumento da veri smanettoni. Benvenuti nello smanettavento. Claude ci crea siti web veramente stupendi, ma quando deve generare un'immagine non sa proprio cosa fare. E se gli chiedi una soluzione ti propone mille siti, API o abbonamenti da pagare. Ma io voglio che faccia lui le cose senza dirgli ogni volta come fare. Per questo ho creato una skill che gli insegna a usare direttamente CiaGPT per generare immagini al posto suo. Guarda qua, stavo creando un sito web con Claude e avevo bisogno di creare delle immagini. Quindi gli ho chiesto semplicemente di farlo e lui, avendo già la mia skill installata, in automatico ha aperto CiaGPT, ha creato l'immagine, se l'hai scaricata e l'hai inserita direttamente nel sito. In questo modo non ho pagato altri abbonamenti e tu, se vuoi questa skill e non vuoi perderti nessun altro regalo dello smanetto a vento, vai su questa pagina, ti ho messo il link in descrizione e ottieni questo e tutti gli altri regali. Oppure commenta a comodo qua sotto e ti mando il link direttamente. Io comunque sono Matteo Zampieri, il tuo smanetto in fiducia e noi ci vediamo domani.
