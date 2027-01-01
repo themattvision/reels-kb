@@ -10044,14 +10044,21 @@
     "shortcode": "DhEDWyRtAP8",
     "permalink": "https://www.instagram.com/reel/DhEDWyRtAP8/",
     "date": "2026-12-17",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Guida passo passo per collegare ChatGPT a Google Drive usando i connettori",
+    "hook_text": "Benevenuto nella SMANETTAVENTO",
     "like_count": 142,
     "comments_count": 144,
-    "duration": 0,
-    "tags": [],
+    "duration": 69,
+    "tags": [
+      "chatgpt",
+      "google-drive",
+      "connettori",
+      "plugin",
+      "automazione",
+      "intelligenza-artificiale"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958132762_18129473026936961_2158520835289067990_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NDM4MDMyNDQ5MjQxMTkwMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=wP5mH4Wl5gMQ7kNvwEooH87&_nc_oc=Adq8Bxn5ebx9_5HFdWwBwvRPIGESm-knE1Oi_rT2knBfLXf_YBkNfejgIhwb2hsGrBc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQLWAzfBxpscRH4OAgLcyjQXVjI7PqASNxPwX6xTsah8bLRcysy5DWzuhtP1zir10vpuiFUArA6R&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbErKJIRCFKWG-nJDBvSVHymqfs7h6l-8Ye3-YucI24ZQ&oe=6B3DA410",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
