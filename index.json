@@ -10206,14 +10206,21 @@
     "shortcode": "DggKTuyCFFn",
     "permalink": "https://www.instagram.com/reel/DggKTuyCFFn/",
     "date": "2026-12-03",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come usare la skill per creare caroselli Instagram con Claude o ChatGPT",
+    "hook_text": "Giorno 3 di 25 Con questa skill ti farò gli stupendi con un semplice \"prova questo crossfire\"",
     "like_count": 155,
     "comments_count": 291,
-    "duration": 0,
-    "tags": [],
+    "duration": 57,
+    "tags": [
+      "claude",
+      "chatgpt",
+      "instagram-carousel",
+      "carousel-skill",
+      "intelligenza-artificiale",
+      "automazione"
+    ],
     "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/942857889_18128333335936961_5254854097569343635_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA0NDI3NzgwMTc0NTQwNDI2Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ZNqXOS8w8zMQ7kNvwHZ9z9R&_nc_oc=Adp9bInFc4bjmLaV4p0-hJAnwKVoY9C8mmw0gk-fsimKfCU9eVi1fFjibQnJ402T0qQ&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQJ_lmEIHRDY2yDk0gRxSZ0HIaIYyXc2Fu7kACenp17Iz8LbYhzATln0vRHg4kWOdryigXUU-vzD&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbwlO_POoe5tcv174rIH6zYL7T9cQb1AaUgiEPJTj8f2g&oe=6B3DCA2C",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
