@@ -10166,14 +10166,20 @@
     "shortcode": "DgxOtC8BEDW",
     "permalink": "https://www.instagram.com/reel/DgxOtC8BEDW/",
     "date": "2026-12-10",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tool_gratuiti",
+    "topic": "Scopri come usare l'app gratuita Vorssaint per sbloccare funzioni nascoste di macOS",
+    "hook_text": "Giorno 10 di 25 (Più di 3.300.000 pubblicate. Trucco che fa dire ad Apple ai compratori 'meglio del tuo Mac')",
     "like_count": 208,
     "comments_count": 485,
-    "duration": 0,
-    "tags": [],
+    "duration": 43,
+    "tags": [
+      "vorssaint",
+      "macos",
+      "github",
+      "open-source",
+      "automazione"
+    ],
     "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/948592889_18128862592936961_2239422284555756478_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA0OTA4MjIwODE2NDc5MDQ4Ng%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=opGLn56SbMAQ7kNvwG64Xs3&_nc_oc=AdpcyK5jV341qmfeNMrDn8_qqGmf8kfmS2HkRsH_6yKARRiSGiPez6ONKNgHNNTBUkg&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQKaiPvmwVGG4ANCa1iaHIoA_Ws7UXagcZ4Lm_yMO7rQqAH7MKw1qGbcpD1lyZ3Y5Y1nz1Fu2dbn&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQa4l81_eSra3QYNdaupnp_Yrfi1jFWWbbpNehzMnFeGFw&oe=6B3DC0AE",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
