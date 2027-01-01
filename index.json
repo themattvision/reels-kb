@@ -9800,14 +9800,20 @@
     "shortcode": "DhQAQ8by1CA",
     "permalink": "https://www.instagram.com/reel/DhQAQ8by1CA/",
     "date": "2026-12-22",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Dimostrazione di Claude Opus 4 che genera un'immagine animata per vendere oggetti su Marketplace con un prompt avanzato",
+    "hook_text": "E uscito Claude Opus 4 ed è incredibile, però con i comandi prompt fa cose assurde",
     "like_count": 10,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 32,
+    "tags": [
+      "claude-opus-4",
+      "prompt-engineering",
+      "animazioni-parallasse",
+      "vendita-marketplace",
+      "intelligenza-artificiale"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958838352_18129852256936961_6225215894792543176_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Nzc0NDQyODY2MzI2MzM2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=n86XmV7_dQEQ7kNvwFX65Ly&_nc_oc=AdrtTTJpTAZEeSpYk-708TMk1Ba9ez0vHL3c1U6ALrZsZeVPem6WFoz40V882zNd3yE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQIjPJyQscl1DO6UckD3TPpLH_eP5Kr3bZNdRY8IZsA1MZJa_Sdm-ImgcPFAwsI1B_FtmHnA-feO&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbUuDe63rO3UOIOYN29_w3SIVhRN5qSQNiFUwqSidIkew&oe=6B3D9C56",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
