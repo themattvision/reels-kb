@@ -10554,14 +10554,20 @@
     "shortcode": "DgC9eTzSN_j",
     "permalink": "https://www.instagram.com/reel/DgC9eTzSN_j/",
     "date": "2026-11-22",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come usare Claude Code con il repo cleanyourtv per rimuovere app preinstallate e pulire la home delle TV Android e Google TV",
+    "hook_text": "PUBBLICITÀ TRACCIAMENTO",
     "like_count": 10,
     "comments_count": 1,
-    "duration": 0,
-    "tags": [],
+    "duration": 53,
+    "tags": [
+      "claude-code",
+      "cleanyourtv",
+      "android-tv",
+      "github",
+      "automazione"
+    ],
     "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/922544863_1806834573880588_3354688933395295535_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNjA1ODU3OTc2MDM3MzczMQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=ckjXmTbGTT8Q7kNvwH2CoHV&_nc_oc=AdqU1M0vKt_2w-8EwuUAk94TD_QJpRz6p5xaC6zf4yQ98K8P-GJ8L9ec6PvH5zfB-sQ&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQKSX-L4OQQ1kzYSOQGEYeqDO90Z-AiuCMHL0zEf-QbTCKaGcITzpKdxo1yOBDVQM6WrBXos8vpV&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZLv_pWRJdM--0Q8LLaJam6x54E2y-CjpDYFsHkUdS3Qw&oe=6B3DC21C",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
