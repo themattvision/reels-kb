@@ -1,0 +1,56 @@
+POST ID: 18115683935334186
+IG ID: 18115683935334186
+SHORTCODE: DgC9eTzSN_j
+PERMALINK: https://www.instagram.com/reel/DgC9eTzSN_j/
+DATA: 2026-11-22
+ORA: 13:55
+
+--- METRICHE ---
+LIKE: 10
+COMMENTI: 1
+DURATA VIDEO: 53 secondi
+CARATTERI CAPTION: 683
+HASHTAG: #claudecode #smarttv #intelligenzaartificiale #aitools #googletv
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude-code, cleanyourtv, android-tv, github, automazione
+TOPIC: Come usare Claude Code con il repo cleanyourtv per rimuovere app preinstallate e pulire la home delle TV Android e Google TV
+
+--- HOOK TESTUALE (dal frame) ---
+PUBBLICITÀ TRACCIAMENTO
+
+--- DESCRIZIONE VISIVA ---
+Il video alterna piani medi di un presentatore che parla a braccia conserte o con gesti estesi, collocato in un ambiente esterno con uno sfondo che sembra un ponte pedonale sotto un cielo azzurro, e screenshot dimostrativi su sfondo nero. Gli screenshot mostrano un'interfaccia di terminale con intestazioni come 'SPONSORIZZAZIONE' e 'Claude Code' (con barra di avanzamento e griglia di方块), seguito da un pannello con la frase '> Questo è il modello della TV dei miei genitori:'. Vengono inoltre mostrate schermate di un repository GitHub denominato 'cleanyourtv' (con l'avatar, la URL github.com/ataroni23/cleanyourtv e il contatore di 51,2k stelle). Altre finestre mostrano un anteprima dell'utente 'Claude Oplo', una sezione 'Per te' con la dicitura 'In evidenza' e 'Solo le app che usi' (con tag per Film, Musica, Foto, Radio, Canali), e un esempio di chat/terminale con il comando '$ tools/restore.sh' che elenca i prompt 'one', 'nero' e 'Come-ogni-app-a-mano'. Appaiono anche overlay testuali come 'Link in descrizione' con una freccia verso il basso.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Claude Code, GitHub, Claude Oplo
+
+--- CAPTION COMPLETA ---
+Ecco il link:
+
+(Se commenti REPO ti mando direttamente il link)
+
+Prima di tutto 👉 clicca segui @themattvision
+
+1 Sulla TV attiva le opzioni sviluppatore e il debug USB
+
+2 Clona il repo, aprilo in Claude Code e incolla il prompt con il modello della tua TV
+
+3 Accetta la richiesta di debug USB sulla TV e rispondi alle domande sulle app da tenere
+
+Funziona con le TV Android e Google TV, Samsung e LG per ora no. Se non ti piace il risultato, con un solo comando rimetti tutto come era.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#claudecode #smarttv #intelligenzaartificiale #aitools #googletv
+
+--- TRASCRIZIONE AUDIO ---
+Non ci posso credere, hai presente quando accendi la televisione e subito nella home ti partono le pubblicità? Ecco. Un tizio dell'India ha dato a Claude Code il modello della televisione dei suoi genitori e lui l'ha trovata da solo sul wifi, ha spento 25 applicazioni preinstallate con pubblicità e tracciamento e ha pure ricreato da zero il sistema operativo della televisione. Ma la figata è che adesso ha messo tutto il codice gratis sull'eTab e ha già quasi 60.000 stelle e funziona con più di 500 modelli di Android e Google TV. In pratica ti basta incollare un prompt su Claude con il modello della tua tv che ti ho messo in descrizione e lui spegne tutto quello che non vuoi e ti mette una home pulita in stile Apple. Tra l'altro se non ti piace con un comando lo rimetti come era prima ma comunque lo puoi modificare come vuoi. E lo so questa cosa è pazzesca io comunque sono Mato Zampieri il tuo smanettone di fiducia il link te l'ho messo in descrizione ma se commenti con questa parola te la mando direttamente. Noi ci vediamo in un prossimo video e tu se ancora stai facendo tutto a mano seguimi che ti insegno io a utilizzare l'intelligenza artificiale.
