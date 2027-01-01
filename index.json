@@ -9984,14 +9984,20 @@
     "shortcode": "DhLg3wpAhcS",
     "permalink": "https://www.instagram.com/reel/DhLg3wpAhcS/",
     "date": "2026-12-20",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
+    "category": "personale",
+    "topic": "Offerta di consulenze AI con sconto fino al 50% sul sito matteozampieri.com",
     "hook_text": "",
     "like_count": 24,
     "comments_count": 2,
-    "duration": 0,
-    "tags": [],
+    "duration": 35,
+    "tags": [
+      "consulenza-ai",
+      "intelligenza-artificiale",
+      "sconto-50",
+      "smytho",
+      "matteozampieri-com"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958777069_18129730048936961_8325453233474371095_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDA1NjQ4MDQ1ODY2NDQ0OTgxMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=EAaXtygWzRcQ7kNvwEfyeqp&_nc_oc=Adr1E-9-6Q904WRPvMt6HnnH3ThuokEiYShxItiCbd_1PCUkL3Et_gohiOa7NMnO_sY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQJVdB8_ABldgZYqHaiN_qZ9pcgXRe_hiBX-LBkmafH8qtSrBfwERtdyh7K3p-SKrfKfmYqZOXCy&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZHn2rQ15eKwsQaIx5JdtKpjJdZ8sRngPsKFM577YdMYQ&oe=6B3DA915",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
