@@ -1,0 +1,58 @@
+POST ID: 18104950370387075
+IG ID: 18104950370387075
+SHORTCODE: DgxOtC8BEDW
+PERMALINK: https://www.instagram.com/reel/DgxOtC8BEDW/
+DATA: 2026-12-10
+ORA: 13:11
+
+--- METRICHE ---
+LIKE: 208
+COMMENTI: 485
+DURATA VIDEO: 43 secondi
+CARATTERI CAPTION: 999
+HASHTAG: #smanettavvento #mac #macos #opensource #github
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tool_gratuiti
+TAG: vorssaint, macos, github, open-source, automazione
+TOPIC: Scopri come usare l'app gratuita Vorssaint per sbloccare funzioni nascoste di macOS
+
+--- HOOK TESTUALE (dal frame) ---
+Giorno 10 di 25 (Più di 3.300.000 pubblicate. Trucco che fa dire ad Apple ai compratori 'meglio del tuo Mac')
+
+--- DESCRIZIONE VISIVA ---
+La griglia di immagini mostra un uomo che presenta un'iniziativa tecnologica a una telecamera. In alcuni fotogrammi è visibile uno schermo di un computer (probabilmente un Mac) che mostra una postazione di lavoro con sfondo sul mare. In un'altra inquadratura compare un'e-mail in arrivo con l'oggetto 'Attivate i 243 GB', che indica una prova di capacità di archiviazione. In altri fotogrammi si vedono spezzoni di un albero di Natale e l'interno di una stanza con un camino acceso e decorazioni, sfondo che sottintende il periodo delle feste durante il quale ci si appresta a inviare regali digitali.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Apple, Mac
+
+--- CAPTION COMPLETA ---
+Ecco il link
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti REGALO ti mando direttamente il link)
+
+Ecco come prendere il tuo regalo
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno 10 e trovi Vorssaint, l’app gratuita che sblocca le funzioni segrete del tuo Mac, con la guida passo passo per installarla e le funzioni più utili spiegate una per una
+
+3 Torna ogni giorno fino a Natale, c’è un regalo nuovo ogni giorno
+
+Il Mac per certe cose è più limitato di Windows. Con Vorssaint regoli il volume di ogni singola app, tieni la cronologia di tutto quello che copi, agganci le finestre ai lati e tagli e incolli i file nel Finder, tutto da una sola icona nella barra dei menu. È gratis, senza account e senza abbonamento, e il codice è pubblico su GitHub con oltre 38 mila stelle.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#smanettavvento #mac #macos #opensource #github
+
+--- TRASCRIZIONE AUDIO ---
+C'è un'app che la Apple non vuole tu conosca, è completamente gratuita e ti sblocca nel Mac delle funzioni segrete che quelli della Apple hanno scelto di nascondere. E la figata è che una volta che l'ha installata trovi tutto qui a portata di mano. Non è solo che il codice è pubblico con più di 20.000 stelle su GitHub e quindi è sicuro e affidabile, ma è anche completamente gratuito. Puoi controllare la batteria, lo spazio, l'internet, la potenza, ma anche una marea di altre funzioni segrete. Tu segui il link a questo regalo, lo trovi in descrizione, ma se commenti con questa parola te lo mando direttamente. Questo è il giorno 10 di 25 del calendario dello smanettavento, ovvero il calendario dell'avvento per chi ha voglia di smanettare anche questo Natale. Io sono Matteo Zampieri, il tuo smanettone di fiducia, e noi ci vediamo domani con il prossimo regalo.
