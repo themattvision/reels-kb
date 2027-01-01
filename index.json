@@ -10493,14 +10493,20 @@
     "shortcode": "DgIvojRRW0B",
     "permalink": "https://www.instagram.com/reel/DgIvojRRW0B/",
     "date": "2026-11-24",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come rimuovere un lampadario da una foto usando la funzione AI di Instagram",
+    "hook_text": "Questa funzionalità di Instagram ti fa risparmiare troppe ore del tuo tempo",
     "like_count": 6,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 25,
+    "tags": [
+      "instagram",
+      "intelligenza-artificiale",
+      "fotoritocco",
+      "risparmio-tempo",
+      "prompt"
+    ],
     "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/928442040_18127574698936961_168031935763740825_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDAzNzY4NjU2MDc3MzQ2NzM5Mw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=f-PUOi38PCcQ7kNvwFjx-gZ&_nc_oc=AdpIrQGtdFXTMTdecstUkJZq3U6eB9JCXklQqtPbbGPcdHrGqh3GoLOOXkhAbMTSTTY&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQK_ARmA_IIbGCYZaqwExWJEKqzvOQuI0RE6Ss0UrJx7Q7wznNI2NPpL7yupjG8PpGizZmpvWHx4&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYAXC0phCB8nWWBgKMGnOjSZDwQbo5GkDo9hdgzAL6iww&oe=6B3DA96A",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
