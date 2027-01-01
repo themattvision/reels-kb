@@ -10717,14 +10717,20 @@
     "shortcode": "Dfo5wJFC6P-",
     "permalink": "https://www.instagram.com/reel/Dfo5wJFC6P-/",
     "date": "2026-11-12",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Claude trova ganci virali su Instagram analizzando i video del tuo settore con un prompt specifico",
+    "hook_text": "CLAUD E TI TROVA GANCI VIRALI",
     "like_count": 0,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 36,
+    "tags": [
+      "claude",
+      "claude-extension",
+      "instagram",
+      "prompt-virale",
+      "automazione"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/899484609_1146414747745280_1973522206019144648_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODcyMzg2MzYxNzI1MDMwMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=LdOQnG-xAbEQ7kNvwHbQ_RW&_nc_oc=AdpfR1mrPYrJvpW61KuB8DAv92kVYIjAQHx7OYKLMG-9Ns3ehYvhqLVoQLtmMNdHE7w&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQKuqS2FLW7cYwYQUE97TqZsv-MsXZpFglHDfa46NBoyFj00IRzM1Vl7KfRxgviJglqYRtP1US3G&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbVaYlGuI_Vw_5wsx-PDku01GZ2OHdw5SDqeOEyx7ygIg&oe=6B3DBB9C",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
