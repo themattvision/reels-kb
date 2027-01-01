@@ -1,0 +1,66 @@
+POST ID: 18580464226074787
+IG ID: 18580464226074787
+SHORTCODE: DgF-oBgtPag
+PERMALINK: https://www.instagram.com/reel/DgF-oBgtPag/
+DATA: 2026-11-23
+ORA: 18:05
+
+--- METRICHE ---
+LIKE: 1
+COMMENTI: 0
+DURATA VIDEO: 42 secondi
+CARATTERI CAPTION: 1026
+HASHTAG: #intelligenzaartificiale #claude #carosello #instagramgrowth #ai
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude, carosello, automazione, intelligenza-artificiale, instagram
+TOPIC: Come usare Claude per generare un carosello Instagram dalle ultime notizie di intelligenza artificiale
+
+--- HOOK TESTUALE (dal frame) ---
+DAL TESTO ALLE SLIDE
+
+--- DESCRIZIONE VISIVA ---
+Il video è un tutorial che mostra un processo di automazione della creazione di contenuti presentati su uno schermo di laptop. I frame mostrano un'interfaccia web utilizzata per gestire dei contenuti: si vedono elementi di UI come un campo di input con placeholder ("Contemporaneo Modern"), strutture di slide, testi di istruzione (in inglese) e un pannello laterale con liste di file o elementi. In alcuni frame (come il 7°), appare un'anteprima laterale di una slide con lo sfondo color senape e un'immagine di un'auto d'epoca con il testo "I'm 4d exotic, it wouldn't come it alone". Parallelamente alle riprese dello schermo, il presentatore (un uomo con maglietta beige)COMMENTA il processo. La sequenza diventa una scaletta editoriale in cui il testo "DAL TESTO ALLE SLIDE" è accompagnato da slogan come "IO SONO MATTEO", "TUTTA LA GUIDA", "UN PROSSIMO VIDEO" e la call to action finale "SCRIVI «CAROSELLO»".
+
+--- PRODOTTI / TOOL VISIBILI ---
+Claude
+
+--- CAPTION COMPLETA ---
+Dal testo alle slide con Claude 👇
+
+Se vuoi la guida completa con anche il testo da incollare, commenta CAROSELLO e te la mando direttamente per messaggio
+
+Prima di tutto 👉 clicca segui @themattvision
+
+1. Vai su Claude e crea un nuovo progetto
+
+2. Chiamalo Carosello
+
+3. Entra nelle istruzioni del progetto
+
+4. Incolla il testo che ti mando se commenti CAROSELLO qui sotto
+
+5. Clicca salva istruzioni
+
+6. Adesso scrivi a Claude di crearti un carosello sulle ultime notizie di intelligenza artificiale di oggi
+
+7. Lui ti farà qualche domanda per capire meglio cosa vuoi
+
+8. Alla fine ti genera il carosello pronto da pubblicare e te lo mostra anche in una pagina web in stile Instagram
+
+Sinceramente questa cosa è pazzesca, non ne avevo mai vista una così comoda per chi pubblica caroselli ogni giorno
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono Matteo Zampieri il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#intelligenzaartificiale #claude #carosello #instagramgrowth #ai risparmiare
+
+--- TRASCRIZIONE AUDIO ---
+No vabbè, mi stai dicendo che se vado su Claude, creo un nuovo progetto e lo chiamo Carosello, vado nelle istruzioni, incollo questo testo che ti ho messo in descrizione, clicco salva istruzioni e gli chiedo di crearmi un carosello sulle ultime notizie di intelligenza artificiale oggi. Lui, dopo avermi fatto delle domande, ti crea un carosello su Instagram pronto per essere pubblicato e me lo presenta addirittura in una pagina web in stile Instagram. Questa cosa è pazzesca e io sono Matteo Zampieri, il tuo smanettone di fiducia. Tu, se vuoi, esattamente tutta la guida, scrivi la parola carosello e te la mando direttamente. Noi ci vediamo ad un prossimo video e tu ricordati di seguirmi se ancora non l'hai fatto.
