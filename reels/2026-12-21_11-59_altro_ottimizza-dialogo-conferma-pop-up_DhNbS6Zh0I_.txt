@@ -1,0 +1,52 @@
+POST ID: 18110347895564686
+IG ID: 18110347895564686
+SHORTCODE: DhNbS6Zh0I_
+PERMALINK: https://www.instagram.com/reel/DhNbS6Zh0I_/
+DATA: 2026-12-21
+ORA: 11:59
+
+--- METRICHE ---
+LIKE: 17
+COMMENTI: 0
+DURATA VIDEO: 32 secondi
+CARATTERI CAPTION: 565
+HASHTAG: #design #ux #ui #uxdesign #interfaccia
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: altro
+TAG: ux, ui, design, pop-up, dialogo-di-conferma, usabilità
+TOPIC: Come ottimizzare il dialogo di conferma nei pop-up per evitare cancellazioni accidentali
+
+--- HOOK TESTUALE (dal frame) ---
+Smettila di fare pop-up "Sei sicuro?"
+
+--- DESCRIZIONE VISIVA ---
+Il video mostra una sequenza di screenshot di interfacce utente (UI) che esemplificano i problemi dei dialoghi di conferma standard. A sinistra è presente un pannello grigio in cui si vedono modali con domande come 'Elimina file?' e 'Rimuovere membro?'. Vengono evidenziati i problemi dell'interfaccia con etichette colorate (es. 'Troppo punti da cui iniziare', 'NIENTE SERVE', 'È NO'). A destra è visibile un presentatore di colore che indica la schermata, associando movimenti delle mani alla spiegazione dei concetti di UX. I frame mostrano il confronto tra un pop-up generico (palo rosso 'SÌ', pulsante grigio 'NO') e un'interfaccia migliore che include dettagli specifici nel testo, come il nome del file ('Mio progetto.pdf') e pulsanti più specifici ('Elimina file', 'Rimuovere membro').
+
+--- PRODOTTI / TOOL VISIBILI ---
+[nessuno]
+
+--- CAPTION COMPLETA ---
+Smetti di fare i popap «Sei sicuro?» 👇
+
+Il testo al centro ti fa perdere l'occhio, quindi testo a sinistra e bottoni a destra.
+Poi togli la domanda e scrivi un verbo e un nome, tipo «Elimina file».
+Metti prima Annulla, poi il bottone rosso che dice cosa succede, e scrivi cosa si perde.
+
+Così nessuno cancella la cosa sbagliata per sbaglio.
+
+Idea di @luiginunesbiz, ricreata in italiano da me.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#design #ux #ui #uxdesign #interfaccia
+
+--- TRASCRIZIONE AUDIO ---
+Basta, smettila di fare i pop-up, sei sicuro? Con il testo al centro l'occhio non sa da dove partire a leggere. Testo a sinistra e i bottoni a destra. Poi togli la domanda perché, sei sicuro, non dici assolutamente niente. Serve un verbo e un nome. Quindi elimina fail e metti una X in alto per chiudere. E via quei sì e no. Prima nulla, poi un bottone rosso che dice esattamente cosa sta per succedere. E scrivi cosa si perde, così nessuno cancella la cosa sbagliata. Io sono Matteo Zampieri, il tuo smanettone di fiducia e noi ci vediamo domani.
