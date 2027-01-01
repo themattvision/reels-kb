@@ -1,0 +1,58 @@
+POST ID: 18138171565681106
+IG ID: 18138171565681106
+SHORTCODE: DhVmsUCpRw3
+PERMALINK: https://www.instagram.com/reel/DhVmsUCpRw3/
+DATA: 2026-12-24
+ORA: 16:13
+
+--- METRICHE ---
+LIKE: 118
+COMMENTI: 83
+DURATA VIDEO: 41 secondi
+CARATTERI CAPTION: 680
+HASHTAG: #smanettavvento #giochidatavolo #claude #natale #intelligenzaartificiale
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude, chatgpt, board-game, prompt, intelligenza-artificiale, smanettavvento
+TOPIC: Claude e ChatGPT ti creano un gioco da tavolo personalizzato usando il prompt del Smanetta Avvento
+
+--- HOOK TESTUALE (dal frame) ---
+[nessun testo rilevato]
+
+--- DESCRIZIONE VISIVA ---
+L'immagine mostra un presentatore in un ambiente domestico con decori natalizi, affiancato da schermate e grafiche. Uno screenshot di un videogioco da tavolo digitale (Spacehopper Universe) mostra una scatola d'azzardo cosparsa di premi (saponi, giochi, libri). Vengono mostrate infografiche di riferimento, tra cui un poster 'Famiglia Spacehopper' con personaggi stilizzati e regole di gioco su fondo blanco. Una sequenza mostra un calendario dell'avvento con un numero '24' e un albero di Natale acceso. Un grafico a torta mostra delle statistiche ('Se vuoi il link...'). Il presentatore gesticola come a spiegare le regole e le modalità di gioco (solo/figlio).
+
+--- PRODOTTI / TOOL VISIBILI ---
+Spacehopper Universe, Space Hopper N
+
+--- CAPTION COMPLETA ---
+Ecco il prompt
+
+Prima di tutto 👉 clicca segui @themattvision
+
+Commenta DADI e ti mando tutti i link.
+
+Ecco come prendere il tuo regalo
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno 24 e trovi la guida con il prompt, rispondi a cinque domande e Claude o ChatGPT ti creano il gioco da tavolo della tua famiglia, anche da stampare
+
+3 Torna ogni giorno fino a Natale, c’è un regalo nuovo ogni giorno
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+È il regalo del giorno 24 del mio Smanettavvento
+
+#smanettavvento #giochidatavolo #claude #natale #intelligenzaartificiale
+
+--- TRASCRIZIONE AUDIO ---
+Non ci posso credere adesso, Claude ti crea giochi da tavolo stupendi e super personalizzati. Ma è stupendo, eh, guarda qua. Qui siamo io, Claude, CagPT e Muse. E in pratica peschi una carta e devi indovinare di chi parla la frase. Tipo, chi ti dà sempre ragione? Beh, ovviamente CagPT. Chi è che ti molla a metà perché hai finito i messaggi? Palesemente Claude. Tra l'altro puoi anche chiedere di farti una versione stampabile e te lo fai in un attimo. Se vuoi giocarci o creare la tua versione ti ho messo il link in descrizione con la guida passo passo. Ma se commenti i dadi te la mando direttamente. Questo è il giorno 24 di 25 del calendario dell'Avvento per chi vuole smanettare anche questo Natale. Benvenuto nello Smanetta Avvento. Io sono Matteo Zampieri, il tuo smanettone di fiducia e ti auguro un buon Natale e noi ci vediamo domani.
