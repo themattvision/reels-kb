@@ -6,8 +6,8 @@ DATA: 2026-10-29
 ORA: 12:53
 
 --- METRICHE ---
-LIKE: 44
-COMMENTI: 12
+LIKE: 52
+COMMENTI: 16
 DURATA VIDEO: 55 secondi
 CARATTERI CAPTION: 721
 HASHTAG: #alexa #alexaplus #intelligenzaartificiale #amazon #smarthome
