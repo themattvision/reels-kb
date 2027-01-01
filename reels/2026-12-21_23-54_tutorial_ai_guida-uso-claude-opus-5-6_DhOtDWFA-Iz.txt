@@ -1,0 +1,60 @@
+POST ID: 18000902361104968
+IG ID: 18000902361104968
+SHORTCODE: DhOtDWFA-Iz
+PERMALINK: https://www.instagram.com/reel/DhOtDWFA-Iz/
+DATA: 2026-12-21
+ORA: 23:54
+
+--- METRICHE ---
+LIKE: 762
+COMMENTI: 554
+DURATA VIDEO: 68 secondi
+CARATTERI CAPTION: 795
+HASHTAG: #claude #opus #intelligenzaartificiale #ai #anthropic
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/opus56)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude-opus-5-6, anthropic, sonnet, prompt-guide, intelligenza-artificiale
+TOPIC: Come usare al meglio Claude Opus 5.6 con la guida gratuita e consigli su Sonnet e Sonnet come assistente principale
+
+--- HOOK TESTUALE (dal frame) ---
+Finalmente è uscito Claude Opus 5.6 e l'ho usato per girare questo reel per parlarvi a itto
+
+--- DESCRIZIONE VISIVA ---
+Il video è un vlog con presentatore che mostra vari screenshot e collage. Viene mostrata una carrellata di immagini delle mascotte di Claude e una brochure di un progetto casa chiamato 'LA CASA DI TATU'. Successivamente si vedono le illustrazioni delle mascotte (panda, gatti) e una griglia stampata con una tabella di dati. In ultimo frame compare un documento di testo con specifiche tecniche o parametri di un modello AI.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Claude Opus 5.6
+
+--- CAPTION COMPLETA ---
+Ecco il link:
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti PAZZESCO te la mando direttamente)
+
+Ecco come usare Opus 5.6 al meglio:
+
+1 Vai su matteozampieri.com/opus56 e apri la guida, è gratis
+
+2 Copia le 8 frasi già pronte in italiano. Parti da «Rendi la grafica più bella», sembra una battuta ma cambia tutto
+
+3 Apri Claude e scegli Opus 5.6 dal menu dei modelli, è incluso nei piani a pagamento
+
+4 Tieni Sonnet per le cose di tutti i giorni e chiama Opus 5.6 quando ti serve un consulente
+
+Costa come Opus 5.5, e fino al 3 gennaio molti piani a pagamento hanno fino al doppio dell'utilizzo.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#claude #opus #intelligenzaartificiale #ai #anthropic
+
+--- TRASCRIZIONE AUDIO ---
+Non ci posso credere, appena è uscito Claude, Opus 5.6, se vi dico che il mondo non sarà più lo stesso, non sto mentendo, questa è tanta roba. Il livello è come Fable 5.2 ma costa come Opus. Pensa che già qualche settimana fa alcune persone lo avevano in anteprima e guarda cosa hanno costruito. Cioè un cortometraggio con una volpe animato solo con il codice, una scena che da 2D diventa 3D con un pellicano con un cavaliere sopra l'acqua che vola, Un panda in una foresta di bambù sotto la pioggia ha disegnato riga per riga di codice, come se un programmatore si mettesse a disegnare con il codice. E anche se questi sono i benchmark, a me non interessano molto perché non cambiano niente. Quello che conta è cosa possiamo farci davvero. Infatti con un piano da 20 euro al mese è tranquillamente utilizzabile. Io però ti consiglio di tenere Sonnet come assistente principale che dirige e chiama Opus 5.6 solamente come consulente. Quindi Sonnet comanda, Opus consiglia e le altre intelligenze artificiali più stupide fanno il lavoro. E se vuoi la guida, te l'ho messo in descrizione per scrivere i prompt al meglio con Opus 5.6, ma se commenti con Pazzesco, te la mando direttamente. Ditemi che cosa ne pensate, io sono Matteo Zampieri, il tuo smanettone di fiducia. Sai tu, se ancora fai tutto a mano, seguimi che ti insegno io a usare l'intelligenza artificiale.
