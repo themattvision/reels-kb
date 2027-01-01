@@ -1,0 +1,53 @@
+POST ID: 17916979797490113
+IG ID: 17916979797490113
+SHORTCODE: DgLHG2uh6-1
+PERMALINK: https://www.instagram.com/reel/DgLHG2uh6-1/
+DATA: 2026-11-25
+ORA: 17:53
+
+--- METRICHE ---
+LIKE: 9
+COMMENTI: 0
+DURATA VIDEO: 81 secondi
+CARATTERI CAPTION: 971
+HASHTAG: nessuno
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: aside, chatgpt, claude, amazon, reso, automazione
+TOPIC: Come usare Aside con ChatGPT o Claude per ottenere il rimborso di un prodotto Amazon quando l'assistenza rifiuta il reso
+
+--- HOOK TESTUALE (dal frame) ---
+L'assistenza di Amazon non ti ha approvato l'reso? Fai questo!
+
+--- DESCRIZIONE VISIVA ---
+Il video è un vlog in cui un uomo, seduto su una poltrona e indossando una maglietta a tema, spiega cosa fare quando l'assistenza di Amazon rifiuta un reso. Mentre parla, il video mostra in sovrimpressione e B-roll degli screenshot di uno schermo. In particolare, si vede la finestra di un'applicazione di chat chiamata 'Chat Servizio Clienti'. Il flusso di conversazione mostrato rigetta inizialmente la richiesta di reso automatica, ma la chat mostra un intervento umano dell'assistenza che, dopo qualche scambio, accetta la 'Richiesta online e conferma l''ordine di reso'. Viene inoltre mostrata la barra degli indirizzi che indica 'selfserve-retire.eu' e un prompt di comando che sembra portare all'apertura di questa pagina, suggerendo l'uso di un tool o script per forzare o gestire la richiesta.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Amazon
+
+--- CAPTION COMPLETA ---
+L’assistenza di Amazon non ti ha approvato il reso? Fai questo 👇
+
+1. Apri Claude o ChatGPT, quello che usi di solito.
+
+2. Installa Aside, il browser gratuito basato su Google Chrome che ha l’intelligenza artificiale dentro. Lo trovi su aside.com.
+
+3. Dai alla tua intelligenza artificiale un prompt molto semplice:
+"Voglio fare il reso di [il tuo prodotto]. Il motivo è [perché lo vuoi restituire]. Contatta l’assistenza, trova il modo di contattare l’assistenza per fare il reso. Usa Aside."
+
+4. Se non vuoi usare questo prompt, spiega tutta la situazione alla tua intelligenza artificiale, in modo molto dettagliato. L’importante è che le dici di usare Aside per fare l’operazione.
+
+Perché proprio Aside? Perché è veramente preciso e fa cose che Claude, ChatGPT o altri modelli da soli magari non farebbero.
+
+Io l’ho usato così e ho avuto il rimborso senza restituire il prodotto.
+
+Se ancora fai tutto a mano, seguimi: ti insegno io a usare l’intelligenza artificiale.
+
+--- TRASCRIZIONE AUDIO ---
+Rimborso approvato senza restituire il prodotto addirittura. Il tuo problema? Qual era il tuo problema? Mi era arrivata la confezione non chiusa bene, quindi era uscita una parte del prodotto e io non mi fido. È una cosa che devo mangiare se per caso è stata contaminata. Ho provato a scrivere il prodotto e la confezione danneggiata, insomma, però mi hanno detto che non si poteva, non sapevo che cosa fare. Quindi sono andato qui sulla mia intelligenza artificiale, ho iniziato a registrare mia mamma che parlava. Lui ha capito cosa deve fare e guarda qua, rimborso approvato senza restituire il prodotto, addirittura non serviva. 30 euro di prodotto che potevi buttare via. E questa è una figata perché quando hai l'intelligenza artificiale settata correttamente, ti basta chiederglielo e lei fa esattamente quello che tu vorresti lei facesse. Ha mandato il messaggio dicendo buonasera, mi è arrivato l'ordine, si è collegato l'operatore, l'operatore ha risposto. L'intelligenza artificiale ha risposto, gli ha confermato dove volevo il rimborso, gli ha chiesto altre cose e appunto ha fatto tutto. Quanto è che ci ha messo? Ci ha messo... ah no, 10 minuti e mezzo. Sicuramente non ci avremmo messo 10 minuti. Mi immagino te, avevi me, e potevo farlo anche senza intelligenza artificiale, ma una persona che non è smanettona, senza l'intelligenza artificiale magari si tiene il prodotto aperto e praticamente viene fregato. Io comunque sono Matteo Zampieri, il tuo smanetto è ne fiducia e tu se ancora fai tutto a mano seguimi che ti insegno io a usare l'intelligenza artificiale.
