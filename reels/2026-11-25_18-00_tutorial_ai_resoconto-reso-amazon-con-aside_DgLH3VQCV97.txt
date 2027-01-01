@@ -1,0 +1,62 @@
+POST ID: 18100796510449864
+IG ID: 18100796510449864
+SHORTCODE: DgLH3VQCV97
+PERMALINK: https://www.instagram.com/reel/DgLH3VQCV97/
+DATA: 2026-11-25
+ORA: 18:00
+
+--- METRICHE ---
+LIKE: 5
+COMMENTI: 1
+DURATA VIDEO: 63 secondi
+CARATTERI CAPTION: 971
+HASHTAG: nessuno
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: aside, claude, chatgpt, amazon-assistenza, automazione
+TOPIC: Come usare Aside con Claude o ChatGPT per ottenere il rimborso Amazon senza restituire il prodotto
+
+--- HOOK TESTUALE (dal frame) ---
+[nessun testo rilevato]
+
+--- DESCRIZIONE VISIVA ---
+```json
+{
+  "hook_text": "L'assistenza di Amazon non ti ha approvato il reso? Fai questo:",
+  "visual_description": "Il video mostra una sequenza in cui un uomo in maglietta fa da narratore (b-roll) mentre l'attenzione si sposta su uno schermo laptop e uno smartphone. Il laptop mostra una finestra dark terminal con codice o output testuale (probabilmente una CLI o script) e contemporaneamente una chat con un'interfaccia AI. Sul telefono è aperta la chat di assistenza clienti di Amazon. La chat mostra una conversazione con l'operatore di Amazon e successivamente una chat denominata 'Claude Assistant' con un'interfaccia di messaggio (modello Sonnet 4) che compone e invia automaticamente una risposta lunga e dettagliata nella chat di Amazon. Infine, viene mostrata la finestra del terminale con il testo verde 'RIMBORSO APPROVATO.'".
+  "visible_products": [
+    "Amazon",
+    "Claude"
+  ]
+}
+```
+
+--- PRODOTTI / TOOL VISIBILI ---
+[nessuno]
+
+--- CAPTION COMPLETA ---
+L’assistenza di Amazon non ti ha approvato il reso? Fai questo 👇
+
+1. Apri Claude o ChatGPT, quello che usi di solito.
+
+2. Installa Aside, il browser gratuito basato su Google Chrome che ha l’intelligenza artificiale dentro. Lo trovi su aside.com.
+
+3. Dai alla tua intelligenza artificiale un prompt molto semplice:
+"Voglio fare il reso di [il tuo prodotto]. Il motivo è [perché lo vuoi restituire]. Contatta l’assistenza, trova il modo di contattare l’assistenza per fare il reso. Usa Aside."
+
+4. Se non vuoi usare questo prompt, spiega tutta la situazione alla tua intelligenza artificiale, in modo molto dettagliato. L’importante è che le dici di usare Aside per fare l’operazione.
+
+Perché proprio Aside? Perché è veramente preciso e fa cose che Claude, ChatGPT o altri modelli da soli magari non farebbero.
+
+Io l’ho usato così e ho avuto il rimborso senza restituire il prodotto.
+
+Se ancora fai tutto a mano, seguimi: ti insegno io a usare l’intelligenza artificiale.
+
+--- TRASCRIZIONE AUDIO ---
+Inborso approvato senza restituire il prodotto addirittura. Tu mamma, qual era il tuo problema? Mi era arrivata la confezione non chiusa bene e io non mi fido, è una cosa che devo mangiare. Io ho provato a scrivere però mi hanno detto che non si poteva, non sapevo che cosa fare. Quindi cosa abbiamo fatto? Sono andato qui sulla mia intelligenza artificiale, ho iniziato a registrare, mia mamma che parlava. Lui ha capito cosa deve fare, ti ha mandato il messaggio dicendo Buonasera, mi è arrivato l'ordine, si è collegato l'operatore, l'operatore ha risposto, l'intelligenza artificiale ha risposto, gli ha confermato dove volevo il rimborso e praticamente rimborso approvato. Ho 30 euro di prodotto che potevi buttare via. Ci ha messo 10 minuti e mezzo. Sicuramente non ci avremmo messo 10 minuti. Ma una persona che non è smanettona, senza l'intelligenza artificiale magari si tiene il prodotto aperto e praticamente viene fregato. Io comunque sono Matteo Zampieri, il tuo smanetto viene fiducia e tu se ancora fai tutto a mano seguimi che ti insegno io a usare l'intelligenza artificiale.
