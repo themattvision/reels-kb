@@ -9760,14 +9760,20 @@
     "shortcode": "DhThXooCWic",
     "permalink": "https://www.instagram.com/reel/DhThXooCWic/",
     "date": "2026-12-23",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
+    "category": "tool_gratuiti",
+    "topic": "Come ottenere l'agenda digitale 2027 integrata con Claude e ChatGPT gratuitamente",
     "hook_text": "",
     "like_count": 175,
     "comments_count": 636,
-    "duration": 0,
-    "tags": [],
+    "duration": 24,
+    "tags": [
+      "claude",
+      "chatgpt",
+      "agenda-2027",
+      "intelligenza-artificiale",
+      "smanettavvento"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/962108137_18129973264936961_4748752578934263670_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA1ODczNDQ0ODg5NTE1ODQyOA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=P0rXWWdv1pkQ7kNvwGsNW7L&_nc_oc=AdppHRVLQl2IBXd3ZJpzmYbKQ3msdOS-8rQXyaGmslS0NF90AsyjqF2kDlxj-LNmEgc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQL7EPpo9PIGd36Qrdram_T8QXJwMsduA9l2V-nWhEOAVYL3knbNrH80a5nLubd6wpmsgr_evUJL&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZTyu016cNYrfKT4928fju_lEp3mPevXnBdfN_F6tX8Xw&oe=6B3DABCB",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
