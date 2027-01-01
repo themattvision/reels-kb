@@ -10066,13 +10066,19 @@
     "permalink": "https://www.instagram.com/reel/DhB4o8-RDsF/",
     "date": "2026-12-17",
     "category": "altro",
-    "topic": "Analisi del Reel in corso",
+    "topic": "Aggiunta delle emote 'Bande de Robux' su Roblox",
     "hook_text": "",
     "like_count": 10,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 15,
+    "tags": [
+      "roblox",
+      "gta",
+      "emote",
+      "robux",
+      "gameplay"
+    ],
     "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/958331087_1562876505679676_2492559490904143014_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Mzc3MDI0NDQ2MzAxNjcwOQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=QnBqkvWAst4Q7kNvwEDc0bi&_nc_oc=AdqhVJVYFGqIJia8-lkZOQuobkcfaoPiBMtewka_Dz_NlfqhfZrlEuo-tbYVw1sSqGk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQLDAFvbXQ76YK0PT_n_G_UuvmI6aLJcRCWvswad9RgrL1cT02JiHJdj111tNuKXHYiTMbeWY5cm&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYFs5cOC99n1n1foxl4KUkKbSl7e3MoNX2JsEfJQdv17g&oe=6B3DB786",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
