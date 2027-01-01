@@ -1,0 +1,72 @@
+POST ID: 17885230788548605
+IG ID: 17885230788548605
+SHORTCODE: DhPzwgnq4MW
+PERMALINK: https://www.instagram.com/reel/DhPzwgnq4MW/
+DATA: 2026-12-22
+ORA: 10:12
+
+--- METRICHE ---
+LIKE: 894
+COMMENTI: 2500
+DURATA VIDEO: 41 secondi
+CARATTERI CAPTION: 888
+HASHTAG: #smanettavvento #claudecode #omniroute #intelligenzaartificiale #chatgpt
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude-code, anthropic, prompt, gratis, intelligenza-artificiale, smanettavvento
+TOPIC: Come ottenere Claude Code gratis usando un prompt e creando account gratuiti senza abbonamento
+
+--- HOOK TESTUALE (dal frame) ---
+Usa Claude Code gratis senza pagare gli abbonamenti
+
+--- DESCRIZIONE VISIVA ---
+La sequenza di fotogrammi mostra uno schermo con l'interfaccia di configurazione di Claude Code (Dashboard e CLI) e una finestra di chat con un modello AI (Opus 4.5) mostrata in testa. Nella parte centrale del video è visibile una finestra di un browser web che mostra i piani di abbonamento con prezzi (Base, Pro, Max) e una finestra di dialogo per la 'RegISTRAZIONE' dove l'utente potrebbe inserire un 'Password'. In basso a destra, alcuni fotogrammi mostrano una finestra grafica con una lista di funzioni di Claude Code e l'interfaccia di un Calendario dell'Avvento digitale (giorno 6 del 25). In alto a destra sono visibili i nomi di due committenti o collaboratori. Un uomo in maglione rosso è la figura centrale e dominante nei frame, in primo piano e in dialogo.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Claude Code, Anthropic
+
+--- CAPTION COMPLETA ---
+Ecco il prompt
+
+Prima di tutto 👉 clicca segui @themattvision
+
+Commenta FIGATA e ti mando tutti i link.
+
+Ecco come prendere il tuo regalo
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno 6 e trovi la guida per usare Claude Code gratis, con il prompt già pronto da copiare
+
+3 Torna ogni giorno fino a Natale, c’è un regalo nuovo ogni giorno
+
+Intanto qui sotto ti lascio i link diretti
+
+ChatGPT per computer
+chatgpt.com/download
+
+Claude per computer
+claude.com/download
+
+OmniRoute, il programma gratuito
+github.com/cheaper-inference/OmniRoute
+
+Gemini, la chiave gratuita per iniziare
+aistudio.google.com/apikey
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+È il regalo del giorno 6 del mio Smanettavvento
+
+#smanettavvento #claudecode #omniroute #intelligenzaartificiale #chatgpt
+
+--- TRASCRIZIONE AUDIO ---
+Ti dicono che devi pagare, addirittura abbonarti per usare Claude Code quando con tre clic e un po' di furbizia puoi farlo completamente gratis. Adesso ti faccio vedere come si fa. Scarica l'app di CiaGPT o Claude sul tuo computer e incolla questo prompt. Ti uscirà questa pagina che è completamente offline sul tuo computer. Quando ti chiede la password tu metti questa. Ora, manda questo prompt, segui la procedura per creare tutti gli account gratuiti che hai fatto. Cioè d'ora in poi hai un miliardo e mezzo di token gratuiti e sono decine di ore di utilizzo di intelligenza artificiale. Se vuoi la guida completa te l'ho messa in descrizione così non devi cercare niente ma se commenti con questa parola te la mando direttamente. Questo è il giorno 6 di 25 del calendario dell'Avvento per chi ha voglia di smanettare anche questo Natale. Benvenuto nello Smanetta-Avvento. Io sono Matteo Zampieri, il tuo smanettone di fiducia e noi ci vediamo domani.
