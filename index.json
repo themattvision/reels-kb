@@ -10616,14 +10616,20 @@
     "shortcode": "Df5GbCKvS3P",
     "permalink": "https://www.instagram.com/reel/Df5GbCKvS3P/",
     "date": "2026-11-18",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come usare OpusClip per generare automaticamente clip video montate con sottotitoli e punteggio di viralità",
+    "hook_text": "TROPP0 FACILE: CLIP GIÀ PRONTI",
     "like_count": 0,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 33,
+    "tags": [
+      "opusclip",
+      "intelligenza-artificiale",
+      "montaggio-video",
+      "clip-automatiche",
+      "contentcreator"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/914872485_1536000501685126_8096336408281576940_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzI4MzE4NzMxOTU4MjE1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=T6_aX-fXiCEQ7kNvwGd7WxE&_nc_oc=AdpU67ptI4RkL0VGdtpq8RGw9kvXwke1tD7ps8-weiaR4JkVrgHdr1BQQT7V5oZjG2M&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQIGHV6GfPv5juogNs_6uqi2rPqvS50lGa1eQeMMfvzrFEKNcYuPzUoze3-oJO648ZALlqiLDRDf&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYS6ac5seE1Evy773df8evL-gEI-zR4dj5scjgcMm0png&oe=6B3DA148",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
