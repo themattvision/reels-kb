@@ -10777,14 +10777,20 @@
     "shortcode": "DfnFBpZBpkK",
     "permalink": "https://www.instagram.com/reel/DfnFBpZBpkK/",
     "date": "2026-11-11",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come usare Claude per creare caroselli Instagram pronti da pubblicare",
+    "hook_text": "CAROSELLI PER I SOCIAL CON CLAUDE",
     "like_count": 9,
     "comments_count": 8,
-    "duration": 0,
-    "tags": [],
+    "duration": 42,
+    "tags": [
+      "claude",
+      "caroselli",
+      "instagram",
+      "automazione",
+      "intelligenza-artificiale"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/900539472_1128305909902319_2984625101554412937_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODIxMDQ5NTEwMTUwNzg1MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=m5iqk5MYyt8Q7kNvwG0hN3J&_nc_oc=AdqHbAzL96fG_abYpcI82_4abZZN8qwxYj_hWwV4bXpu3KDD9qxIBX1gd7ayzW9idrU&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQJJluTV5AAU8dd9HE5fmvl1bUn5EHCqh_Nq92G-OH0_HeiyPj_HXENl69at48Bouieq338F9gc6&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQZa3Ht1gZm-sJ5cETLGIaxacLkMHQGaZKvz0SnJfGXCbg&oe=6B3DB6B9",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
