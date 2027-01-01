@@ -6,8 +6,8 @@ DATA: 2026-10-20
 ORA: 16:43
 
 --- METRICHE ---
-LIKE: 260
-COMMENTI: 392
+LIKE: 267
+COMMENTI: 410
 DURATA VIDEO: 33 secondi
 CARATTERI CAPTION: 715
 HASHTAG: #adv #intelligenzaartificiale #opusclip #montaggiovideo #contentcreator
