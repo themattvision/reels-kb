@@ -1,0 +1,60 @@
+POST ID: 18110118455460159
+IG ID: 18110118455460159
+SHORTCODE: DgdnHHyqExD
+PERMALINK: https://www.instagram.com/reel/DgdnHHyqExD/
+DATA: 2026-12-02
+ORA: 22:20
+
+--- METRICHE ---
+LIKE: 216
+COMMENTI: 321
+DURATA VIDEO: 57 secondi
+CARATTERI CAPTION: 785
+HASHTAG: #smanettavvento #intelligenzaartificiale #claude #chatgpt #immaginiai
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude, chatgpt, skill-claude, generazione-immagini, automazione, gratis
+TOPIC: Come usare la skill che permette a Claude di generare immagini tramite ChatGPT senza abbonamenti aggiuntivi
+
+--- HOOK TESTUALE (dal frame) ---
+Giorno 2 di 25
+Stiamo imparando ad accrescere le
+piccole abitudini della vita
+
+--- DESCRIZIONE VISIVA ---
+Un uomo in maglietta nera, di fronte a una webcam in un ambiente domestico, si tocca la fronte con le dita indice e medio, facendo un gesto clinico e da esperto, come se stessi inserendo i dati in un sistema. Appare una schermata di computer (uno smartphone in mano) dove è visualizzato un sito web (Forno Rosso), con il testo "La pizza come la faceva nonna Rosa" e un menu "I nostri piatti". Su una delle icone della barra del browser spuntano le parole "Foto mancante" (con link img.notimage.org), come a dire che ci siano delle problematiche visive da correggere. Il presentatore spiega come il sistema sta gestendo il flusso, con le parole su schermo che cambiano in modo sincronizzato con le sue parole: "COME FARE", "QUA STAVO", "INSTALLATA". Il concetto è quello di stabilire un flusso logico tra la spiegazione dell'evoluzione delle immagini mancanti e l'implementazione di un sistema per risolverle in autonomia.
+
+--- PRODOTTI / TOOL VISIBILI ---
+ChatGPT, Claude Code, GitHub
+
+--- CAPTION COMPLETA ---
+Ecco il link:
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti COMODO ti mando direttamente il link)
+
+Ecco come prendere il tuo regalo:
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno e scopri la mia skill che insegna a Claude a creare le immagini con ChatGPT, con la guida per installarla
+
+3 Torna ogni giorno fino a Natale, c’è un regalo nuovo ogni giorno
+
+Così Claude le immagini te le crea da solo: apre ChatGPT, le genera, le scarica e te le mette dove servono. Senza API (i codici a pagamento dei programmatori) e senza altri abbonamenti.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#smanettavvento #intelligenzaartificiale #claude #chatgpt #immaginiai
+
+--- TRASCRIZIONE AUDIO ---
+È possibile creare immagini con Claude senza pagare altri abbonamenti? Oggi vediamo come fare. Questo è il giorno 2 di 25 in cui ti regalo ogni giorno uno strumento da veri smanettoni. Benvenuti nello smanettavento. Claude ci crea siti web veramente stupendi, ma quando deve generare un'immagine non sa proprio cosa fare. E se gli chiedi una soluzione ti propone mille siti, API o abbonamenti da pagare. Ma io voglio che faccia lui le cose senza dirgli ogni volta come fare. Per questo ho creato una skill che gli insegna a usare direttamente CiaGPT per generare immagini al posto suo. Guarda qua, stavo creando un sito web con Claude e avevo bisogno di creare delle immagini. Quindi gli ho chiesto semplicemente di farlo e lui, avendo già la mia skill installata, in automatico ha aperto CiaGPT, ha creato l'immagine, se l'hai scaricata e l'hai inserita direttamente nel sito. In questo modo non ho pagato altri abbonamenti e tu, se vuoi questa skill e non vuoi perderti nessun altro regalo dello smanetto a vento, vai su questa pagina, ti ho messo il link in descrizione e ottieni questo e tutti gli altri regali. Oppure commenta a comodo qua sotto e ti mando il link direttamente. Io comunque sono Matteo Zampieri, il tuo smanetto in fiducia e noi ci vediamo domani.
