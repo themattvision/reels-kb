@@ -1,0 +1,38 @@
+POST ID: 17992779288095223
+IG ID: 17992779288095223
+SHORTCODE: DhQAQ8by1CA
+PERMALINK: https://www.instagram.com/reel/DhQAQ8by1CA/
+DATA: 2026-12-22
+ORA: 12:01
+
+--- METRICHE ---
+LIKE: 10
+COMMENTI: 0
+DURATA VIDEO: 32 secondi
+CARATTERI CAPTION: 42
+HASHTAG: #claude #opus #56
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: no
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: claude-opus-4, prompt-engineering, animazioni-parallasse, vendita-marketplace, intelligenza-artificiale
+TOPIC: Dimostrazione di Claude Opus 4 che genera un'immagine animata per vendere oggetti su Marketplace con un prompt avanzato
+
+--- HOOK TESTUALE (dal frame) ---
+E uscito Claude Opus 4 ed è incredibile, però con i comandi prompt fa cose assurde
+
+--- DESCRIZIONE VISIVA ---
+Il video mostra un tutorial con uno screen recording di un laptop. Lo schermo visualizza un document o una funzione (probabilmente una 'Canvas' o 'Skills') di Claude denominata 'create-pdp-skill'. Al centro dello schermo c'è un'illustrazione a fumetti di un uomo seduto che interagisce con una scatola aperta: da una parte la scatola è vuota o contiene oggetti generici, mentre dall'altra contiene vestiti specifici (una maglietta e un cappello di Babbo Natale) e la scatola stessa porta un cartello rosso che dice 'VENDUTO'. Il presentatore indica le diverse sezioni del documento, evidenziando titoli come 'L'I'A vende le tue cose usate' e descrizioni del 'prompt' tecnico che instrada l'intelligenza artificiale. L'interfaccia visibile è in lingua italiana.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Claude Opus 4
+
+--- CAPTION COMPLETA ---
+Addio prompt engineer 👷 #claude #opus #56
+
+--- TRASCRIZIONE AUDIO ---
+Non ci posso credere, Opus 5.6 è senza senso. Nella guida di oggi, dove faccio vedere come vendere le cose con l'intelligenza artificiale che fa tutto da sola, tipo su Facebook Marketplace, gli ho detto l'immagine della guida animala, tipo come se fosse quell'effetto, un po' di animazioni in parallasse che fanno nei videogiochi tipo League of Legends e queste cose qua. Dopo 9 minuti e 14 mi ha dato questo risultato. Allora, questa era l'immagine di partenza. Questo qua è il risultato finale. Lui ha scontornato ogni singolo pezzetto e ha la resa animata. Sta cosa è pazzesca, cioè, io sono senza parole.
