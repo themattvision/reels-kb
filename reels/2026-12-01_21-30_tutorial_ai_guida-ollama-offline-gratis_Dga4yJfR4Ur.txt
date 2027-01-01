@@ -1,0 +1,58 @@
+POST ID: 18475343671191981
+IG ID: 18475343671191981
+SHORTCODE: Dga4yJfR4Ur
+PERMALINK: https://www.instagram.com/reel/Dga4yJfR4Ur/
+DATA: 2026-12-01
+ORA: 21:30
+
+--- METRICHE ---
+LIKE: 172
+COMMENTI: 147
+DURATA VIDEO: 54 secondi
+CARATTERI CAPTION: 684
+HASHTAG: #smanettavvento #intelligenzaartificiale #ollama #offline #gratis
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: ollama, intelligenza-artificiale, offline, guida-gratis, smanettavento
+TOPIC: Come usare Ollama per l'intelligenza artificiale offline con la guida gratuita del calendario dell'avvento
+
+--- HOOK TESTUALE (dal frame) ---
+Giorno 1 di 25 del calendario dell'avvento, per mostrare anche durante la festa di Natale
+
+--- DESCRIZIONE VISIVA ---
+Il video mostra un uomo che introduce un progetto di sviluppo software. Vengono mostrate le fasi di stampa da un computer che visualizza un IDE/conversazione AI alla stesura di un prompt dettagliato ('crea un documento word documento dal tema adriano baccenbro') e la selezione di stili di contabilità. Successivamente si passa a una schermata dell'app 'Open Source' che simula un calendario dell'avvento digitale con un sacchetto natalizio rosso e il numero '01'. Il narratore spiega che sta registrando e inviando questo contenuto come regalo a una persona.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Open Source, Google
+
+--- CAPTION COMPLETA ---
+Ecco il link:
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti LAMAAAA ti mando direttamente il link)
+
+Ecco come prendere il tuo regalo:
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno e scopri la guida per usare l’intelligenza artificiale offline con Ollama
+
+3 Torna ogni giorno fino a Natale, c’è un regalo nuovo ogni giorno
+
+Così puoi usare l’intelligenza artificiale gratis, senza internet e con tutti i tuoi dati che restano sul tuo computer.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#smanettavvento #intelligenzaartificiale #ollama #offline #gratis
+
+--- TRASCRIZIONE AUDIO ---
+Giorno 1 di 25 in cui ti faccio un regalo davvero smanettone fino a Natale. Benvenuti nello smanettavento. Tutti parlano di intelligenza artificiale offline, ma realmente com'è che si usa? Oggi ti regalo la guida per usare gratis e offline l'intelligenza artificiale direttamente nel tuo computer. E il risultato è una figata, eh, guarda qua. Io adesso stacco il wifi, prendo tutti questi appunti qua ultradisordinati, glieli do a questo programma, gli chiedo che devo studiare questi appunti, dimmi da dove partire e faccio in via. E lui, senza internet, sta analizzando e utilizzando l'intelligenza artificiale, completamente offline, e in pochi secondi mi dice direttamente da dove partire, ordine consigliato e tutto quello che mi ero segnato negli appunti. Si chiama Ollama, ma se vuoi il link alla guida completa e non vuoi perderti nessun altro regalo dello smanetta vento, vai su questa pagina e scarta gratis tutti i tuoi regali, oppure commenta questa parola e ti mando il link direttamente. Io comunque sono Matteo Zampieri, il tuo smanettone di fiducia, e noi ci vediamo domani.
