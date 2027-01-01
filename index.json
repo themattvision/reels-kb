@@ -9943,14 +9943,21 @@
     "shortcode": "DhNNkYeC4K9",
     "permalink": "https://www.instagram.com/reel/DhNNkYeC4K9/",
     "date": "2026-12-21",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come trovare e usare i repository GitHub per montare video con l'AI",
+    "hook_text": "10 REPOSITORY GITHUB PER MONTARE VIDEO CON L'AI",
     "like_count": 8,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 10,
+    "tags": [
+      "github",
+      "n8n",
+      "shotcut",
+      "kjai",
+      "video-editing",
+      "intelligenza-artificiale"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/968996168_18129771499936961_4362308394954862455_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Njk1ODUxNDExMDM2NjM5Nw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=GEMsUlw7owcQ7kNvwEaA8Ub&_nc_oc=AdoW4ZzlS_CInLeqpQ6BPjfDbXok5AlclkAD9nU0bEvjdto-Q3PsB4X_hbVZejZxhEs&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQI4IJf2jYFmXLU_VEJeB533oKSdJ1rkt0SvD1WXKpGjKHayohMszayXd3pkiE_DfsYh8QNFfDX4&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbSfI96i-3M8odbQtr-4IbNQjcobjpNNYDGAFl07tBwXQ&oe=6B3DB499",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
