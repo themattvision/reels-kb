@@ -10656,14 +10656,20 @@
     "shortcode": "Df2h3EohfaO",
     "permalink": "https://www.instagram.com/reel/Df2h3EohfaO/",
     "date": "2026-11-17",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come creare un carosello Instagram con Claude usando il progetto \"Carosello\"",
+    "hook_text": "LA GUIDA COMPLETA AL CAROSELLIO",
     "like_count": 6,
     "comments_count": 6,
-    "duration": 0,
-    "tags": [],
+    "duration": 42,
+    "tags": [
+      "claude",
+      "carosello",
+      "intelligenza-artificiale",
+      "instagram",
+      "risparmio-tech"
+    ],
     "thumbnail_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.71878-15/911534685_1858068635330608_1383727784087164076_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMjU1OTQzNjQzNzc4MDExMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=N17qHrz1hQQQ7kNvwGGoygD&_nc_oc=AdpdPICrjWIeUAhTuJiRnHvR9Po2hkPgeJ7HGLjLf1JUsivshEIunX2qB4a8-dNqKhU&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQIqhtdGc65d0Up-q0N-DJmbTmI5n9k2-eJ33MFHAhiIow0Y_WNP_N60PQ3nqI3rWZ0G6ehPjYWC&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQYlLcUUm3VVvv4q2jcIDb1tHWuKKIUC2EqHBJNyrWMMsQ&oe=6B3DBDDE",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
