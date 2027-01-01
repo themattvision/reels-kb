@@ -9964,14 +9964,20 @@
     "shortcode": "DhNMowbNR6E",
     "permalink": "https://www.instagram.com/reel/DhNMowbNR6E/",
     "date": "2026-12-21",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Come trovare e usare i 10 repository GitHub consigliati per montare video con l'intelligenza artificiale usando Claude Code",
+    "hook_text": "10 REPOSITORY GITHUB PER MONTARE VIDEO CON L'AI",
     "like_count": 13,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 10,
+    "tags": [
+      "github",
+      "claude-code",
+      "montaggio-video",
+      "intelligenza-artificiale",
+      "tool-gratuiti"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/958216652_18129771094936961_3334519191266578273_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ig_cache_key=NDA1Njk1NDQxNjY2Mzk2MTIyMA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=k6kVALeapX8Q7kNvwFsYmN_&_nc_oc=AdocHVtaMXgwb21R9uQzJnQWurZFAqvQyI4nEPis8G9yAO-O_XDoYhvKoG2-iCXNVS0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=y_IOLfn0QVARpL28DIFZIA&_nc_tpa=Q5bMBQIs9KMlJX5_c6d3BoD3LiM51KYxgNdJnowJ_z7C9ppZseBwch2W3IrHSvMy_06WAkfjitvuIO0u&_nc_ct=FQQlBhUKLDwVChUEAAAA&oh=00_AQbakhm8wP5xhevJLTzm7WHX_CUGzzVLVnK-XS4igESuNA&oe=6B3DB15F",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
