@@ -1,0 +1,62 @@
+POST ID: 17889042576628869
+IG ID: 17889042576628869
+SHORTCODE: Dg8Rh_VRouS
+PERMALINK: https://www.instagram.com/reel/Dg8Rh_VRouS/
+DATA: 2026-12-14
+ORA: 20:07
+
+--- METRICHE ---
+LIKE: 3456
+COMMENTI: 339
+DURATA VIDEO: 36 secondi
+CARATTERI CAPTION: 835
+HASHTAG: #muse #meta #intelligenzaartificiale #privacy #smanettone
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: no
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: muse-ai, meta, privacy, dati-personali, intelligenza-artificiale
+TOPIC: Come disattivare la condivisione dei dati in Muse AI di Meta per proteggere la tua privacy
+
+--- HOOK TESTUALE (dal frame) ---
+[nessun testo rilevato]
+
+--- DESCRIZIONE VISIVA ---
+Il video è un vlog in stile selfie in un ambiente domestico, con un albero di Natale e quadri a parete in secondo piano. Un uomo con una felpa nera è al centro dell'azione, parlando e gesticolando verso la fotocamera. L'elemento visivo distintivo sono le notifiche del sistema operativo (simili a quelle di macOS dinamiche) che compaiono e scompaiono nell'angolo superiore dello schermo. Si vedono pop-up dell'app 'Muse' (con logo a forma di nuvola/grigio e avatar di un volto stilizzato), notifiche di credito/utilizzo mostranti l'importo '$47.80', pop-up di 'Chiacchiericci' o chat secondarie (Chat secondaria, 'Sto usando i consigli...'), notifiche di pagamenti (Credit card, Pay with Link) e un'interfaccia per la configurazione di 'Speech' o dati secondari. Il presentatore risponde visivamente a questi pop-up con gesti specifici e le parole sottotitolate a schermo (es. 'dati', 'sì è un', 'tu anche').
+
+--- PRODOTTI / TOOL VISIBILI ---
+Muse AI, Meta, Pay with Link
+
+--- CAPTION COMPLETA ---
+Ecco come sistemare
+
+Prima di tutto 👉 clicca segui @themattvision
+
+Commenta GUIDA e ti mando la guida completa per disattivare
+
+Ecco i passaggi
+
+1 Apri l'app Muse e tocca il menu in alto a sinistra, le due righe
+
+2 In basso a sinistra tocca la rotellina delle Impostazioni
+
+3 Scorri giù e apri Controlli dei dati
+
+4 Spegni l'interruttore Contribuisci a migliorare i nostri modelli di IA
+
+Se l'interruttore è grigio e non si sposta vuol dire che hai già fatto opposizione all'uso dei tuoi dati con Meta, quindi sei già a posto come me.
+
+Così continui a usare Muse, ma i tuoi dati non servono più a migliorare le intelligenze artificiali di Meta.
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#muse #meta #intelligenzaartificiale #privacy #smanettone
+
+--- TRASCRIZIONE AUDIO ---
+Non so se lo sai, ma questo simpatico animaletto ti sta rubando tutti i dati e adesso ti faccio vedere come sistemare. Si chiama Muse, la nuova intelligenza artificiale di quelli di Meta che per quanto funzioni veramente bene ha questo grandissimo problema. Ovvero usa i tuoi dati per migliorare le loro intelligenze artificiali. Ma non ti preoccupare perché c'è qui il tuo smanettone di fiducia pronto qui a darti la mano. Ti basterà andare su impostazioni, dati e disattivare la condivisione dei tuoi dati per essere al sicuro. Quando un prodotto è gratis vuol dire che il prodotto sei tu, a meno che non sia un prodotto fatto dal tuo smanettone di fiducia. Infatti noi ci vediamo domani e tu anche oggi hai smanettato.
