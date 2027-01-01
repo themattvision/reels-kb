@@ -10757,14 +10757,20 @@
     "shortcode": "DfnvGYsMU8S",
     "permalink": "https://www.instagram.com/reel/DfnvGYsMU8S/",
     "date": "2026-11-12",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "automazione",
+    "topic": "Scopri l'app per Apple Watch che trascrive la tua voce e ti permette di interagire con ChatGPT direttamente dal polso",
+    "hook_text": "Quest'App ti permette di usare l'Intelligenza artificiale con l'Apple Watch",
     "like_count": 57,
     "comments_count": 8,
-    "duration": 0,
-    "tags": [],
+    "duration": 44,
+    "tags": [
+      "apple-watch",
+      "chatgpt",
+      "intelligenza-artificiale",
+      "trascrizione-vocale",
+      "app-applewatch"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/898885897_18126323551936961_1079437715915748983_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAyODM5NTUzODcyMDMxMzEwNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=YxwbLNWJNHYQ7kNvwGBWCqj&_nc_oc=Adq-TPhaZnEzyNTSdvQW44j57o24aeCaBcSwgFhz4EdDT2FdFED-m0G-4IFyfWxGT68&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQJrHOOiAqfMAKeKDKmiOexlfI3hBWRRv4LrHd4hYrkCvVHhEhMPHcLaZrvK0NFv0htmzUT5ScOX&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQY_MIGbs3jCDqeW6d1dlROkQMquTZczIhUL4xwAqWgp3A&oe=6B3DA692",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
