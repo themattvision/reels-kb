@@ -10636,14 +10636,20 @@
     "shortcode": "Df4KAZAx0Lu",
     "permalink": "https://www.instagram.com/reel/Df4KAZAx0Lu/",
     "date": "2026-11-18",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
+    "category": "news_ai",
+    "topic": "Analisi di GTA 6 realizzato senza l'uso di intelligenza artificiale",
     "hook_text": "",
     "like_count": 371,
     "comments_count": 8,
-    "duration": 0,
-    "tags": [],
+    "duration": 52,
+    "tags": [
+      "gta-6",
+      "intelligenza-artificiale",
+      "videogame",
+      "vice",
+      "storytelling"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/910383718_18126989089936961_3023571882346094126_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDAzMzAxNzQ3MzYzMTk5NDYwNg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=FD_7lR__wngQ7kNvwGVBgXd&_nc_oc=AdpMsEpFTs4QIXXIj9gVrU3bN4_9aqH_v9lRPUjQwidKMaIOCbxYQ2U61uSYbUb536s&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQISMeaUuvjiqnulwP0-P41_c639STRjy-5zf7RW0NNtU8j_qFEF5Z0dQRF0c4LAmgGEBSDW2jdC&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYrA_nNuYix3qXBWkZd3keMLNCE_1BDyme1JrY8ntcMbQ&oe=6B3D9FCA",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
