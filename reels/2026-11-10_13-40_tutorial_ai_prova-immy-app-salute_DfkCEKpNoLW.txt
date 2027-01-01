@@ -6,8 +6,8 @@ DATA: 2026-11-10
 ORA: 13:40
 
 --- METRICHE ---
-LIKE: 1653
-COMMENTI: 1022
+LIKE: 2839
+COMMENTI: 1610
 DURATA VIDEO: 72 secondi
 CARATTERI CAPTION: 635
 HASHTAG: #immy #appsalute #applesalute #figma #intelligenzaartificiale
