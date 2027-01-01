@@ -1,0 +1,58 @@
+POST ID: 18109725749652686
+IG ID: 18109725749652686
+SHORTCODE: DhEDWyRtAP8
+PERMALINK: https://www.instagram.com/reel/DhEDWyRtAP8/
+DATA: 2026-12-17
+ORA: 20:37
+
+--- METRICHE ---
+LIKE: 142
+COMMENTI: 144
+DURATA VIDEO: 69 secondi
+CARATTERI CAPTION: 627
+HASHTAG: #smanettavvento #chatgpt #googledrive #intelligenzaartificiale #connettori
+
+--- FLAGS ---
+CTA COMMENTO: sì
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/smanettavvento)
+
+--- CATEGORIA ---
+CATEGORIA: tutorial_ai
+TAG: chatgpt, google-drive, connettori, plugin, automazione, intelligenza-artificiale
+TOPIC: Guida passo passo per collegare ChatGPT a Google Drive usando i connettori
+
+--- HOOK TESTUALE (dal frame) ---
+Benevenuto nella SMANETTAVENTO
+
+--- DESCRIZIONE VISIVA ---
+Il video mostra un uomo in felpa chiara che presenta contenuti relativi allo sviluppo software e alla programmazione. I frame alternano il presentatore a primissimi piani di uno schermo del computer. Si vedono interfacce di terminali di sviluppo software con file system di un progetto, edittori di codice, righe di comandi di terminal (con testo piccolo non identificabile del tutto) e uno sfondo con un albero di Natale illuminato in home office. Complessivamente l'audio parla di problemi tecnici nella configurazione dei permessi e di workflow di lavoro.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Google
+
+--- CAPTION COMPLETA ---
+Ecco il link
+
+Prima di tutto 👉 clicca segui @themattvision
+
+Commenta CONNETTORI e ti mando tutti i link.
+
+Ecco come prendere il tuo regalo
+
+1 Vai su matteozampieri.com/smanettavvento
+
+2 Scarta il regalo del giorno 17 e trovi la guida per collegare ChatGPT a Google Drive e fare pulizia tra i tuoi file
+
+3 Torna ogni giorno fino a Natale, c’è un regalo nuovo ogni giorno
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+È il regalo del giorno 17 del mio Smanettavvento
+
+#smanettavvento #chatgpt #googledrive #intelligenzaartificiale #connettori
+
+--- TRASCRIZIONE AUDIO ---
+Non ci posso credere ci ho appena scoperto che avevo il Google Drive pieno perché avevo 500 file chiamati senza titolo che erano pure nascosti e ovviamente chi è che me li ha trovati? CiaGPT. Adesso ti starai chiedendo com'è che hai connesso CiaGPT con Google Drive? Beh, ho usato i connettori. Infatti la figata è che puoi connettere qualsiasi cosa, Canva, Dropbox, la tua email. Ma capisco che non c'è mai il tempo di mettersi là e capire come fare. Per questo motivo c'è qui il tuo smanettone di fiducia pronto qui a darti una mano. Andate nel vostro CiaGPT, cliccate nella vostra iconcina, cliccate su impostazioni, andate in basso e cliccate plugin. E anche su Claude bisogna andare su impostazioni e poi plugin. E da qui puoi gestire tutto quello che vuoi. E una volta connesso ti basterà chiederglielo, guarda qua, vado a chiedere quante email promozionali mi sono arrivate oggi, lui un attimo ci pensa, si connette a Google e risponde automaticamente con tutte le email ricevute. Tu se vuoi la guida passo passo ti ho messo il link in descrizione ma se commenti i connettori te la mando direttamente. Questo è il giorno 17 di 25 in cui ti faccio un regalo se hai voglia di smanettare anche questo Natale. Benvenuto nello SmanettaVento. Noi ci vediamo domani col prossimo regalo e in caso non ci vedessimo buone feste.
