@@ -1,0 +1,62 @@
+POST ID: 17886088257545324
+IG ID: 17886088257545324
+SHORTCODE: DhlOscAuOLA
+PERMALINK: https://www.instagram.com/reel/DhlOscAuOLA/
+DATA: 2026-12-30
+ORA: 17:51
+
+--- METRICHE ---
+LIKE: 168
+COMMENTI: 6
+DURATA VIDEO: 62 secondi
+CARATTERI CAPTION: 924
+HASHTAG: #apple #iphone #icloud #microsoft #intelligenzaartificiale
+
+--- FLAGS ---
+CTA COMMENTO: no
+CTA FOLLOW: sì
+LINK IN CAPTION: sì (matteozampieri.com/pico)
+
+--- CATEGORIA ---
+CATEGORIA: news_ai
+TAG: apple-pico, image-compression, microsoft-gencodec, iphone, icloud
+TOPIC: Apple presenta il nuovo formato foto PICO che riduce del 70% il peso mantenendo la qualità, confrontato con lo strumento gratuito di Microsoft Gencodec
+
+--- HOOK TESTUALE (dal frame) ---
+[nessun testo rilevato]
+
+--- DESCRIZIONE VISIVA ---
+Il video è un monologo parlato da un uomo in un ufficio, accompagnato da diverse sovrposizioni grafiche esemplificative. Vengono mostrati uno screenshot di un'immagine che illustra il concetto di 'Image Compression', un'infografica con il testo 'What Matters in Practical Learner Image Compression', l'immagine di una fotocamera reflex per simboleggiare la qualità, un rendering di corridoi di un data center per indicare i supercomputer, e uno screenshot dettagliato di un'interfaccia di chat. Sono inoltre visibili i loghi di Apple, Microsoft e GitHub, accompagnati da ritratti ritagliati di Steve Jobs e Bill Gates.
+
+--- PRODOTTI / TOOL VISIBILI ---
+Apple, Microsoft, GitHub, iPhone
+
+--- CAPTION COMPLETA ---
+Ecco il link
+
+Prima di tutto 👉 clicca segui @themattvision
+
+(Se commenti SPAZIO ti mando direttamente i link in privato)
+
+Apple ha presentato un nuovo formato per le foto. Si chiama PICO, chi guarda la foto vede la stessa qualità, ma sul telefono pesa quasi il 70% in meno.
+
+Ecco come vederlo con i tuoi occhi
+
+1 Vai su matteozampieri.com/pico
+
+2 Scegli una foto e trascina la barra per vedere il prima e il dopo
+
+3 Per provare quello di Microsoft, gratis per tutti, vai su matteozampieri.com/gencodec (qui serve un po’ di voglia di smanettare)
+
+Quello di Apple per adesso si può solo guardare, il programma per usarlo sulle nostre foto non c’è.
+
+Secondo te lo tiene per il prossimo iPhone o vuole che continuiamo a riempire iCloud?
+
+Se ti sono stato utile 👉 clicca segui @themattvision
+
+Io sono il tuo smanettone di fiducia, noi ci vediamo ad un prossimo video!
+
+#apple #iphone #icloud #microsoft #intelligenzaartificiale
+
+--- TRASCRIZIONE AUDIO ---
+Sopro cose potenzialmente utili parte 1. Hai presente quando l'iPhone ti dice che lo spazio è finito e tu magari cancelli anche le foto, paghi l'iCloud tutti i mesi? A Maggi ricercatori Apple hanno presentato un nuovo formato completamente nuovo per le immagini che hanno creato con l'intelligenza artificiale. Si chiama Pico e per chi guarda la foto ha la stessa qualità, ma per chi invece la tiene sul telefono pesa quasi il 70% in meno rispetto agli ultimi formati usciti. Non serve mica un super computer, eh, perché funziona tranquillamente anche sull'iPhone che apre comunque le immagini quasi istantaneamente. E siccome avevo letto che Apple l'aveva messa gratis per tutti, sono andato a vedere, c'è lo studio, il sito dove ci sono le immagini prima e dopo, anche quelle scaricabili, ma non c'è il programma per farlo anche noi sulle nostre foto. Cioè è come se un pizzaiolo ti fanno usare la pizza e poi te la riporta in cucina senza neanche dartela. Microsoft invece ha fatto una cosa simile, però almeno lei l'ha messa gratis online per tutti. Quindi secondo te è meglio Apple o Microsoft? E secondo te Apple se la sta tenendo per il prossimo iPhone oppure vuole che continuiamo a riempire il nostro iCloud? Comunque io sono Matteo Zampieri, il tuo smanettone di fiducia e noi ci vediamo ad un prossimo video.
