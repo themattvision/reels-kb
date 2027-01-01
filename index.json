@@ -10473,14 +10473,20 @@
     "shortcode": "DgKX8KShcLi",
     "permalink": "https://www.instagram.com/reel/DgKX8KShcLi/",
     "date": "2026-11-25",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "tutorial_ai",
+    "topic": "Claude analizza i video di Instagram e genera una tabella di hook per i tuoi contenuti video",
+    "hook_text": "Da ocaei Claude ti TROVA IL GANCIO GIUSTO",
     "like_count": 0,
     "comments_count": 0,
-    "duration": 0,
-    "tags": [],
+    "duration": 36,
+    "tags": [
+      "claude",
+      "instagram",
+      "prompt",
+      "hook-video",
+      "ai"
+    ],
     "thumbnail_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.71878-15/926071674_1179164621286483_1852478153113227492_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&_nc_map=urlgen_bucketless&ig_cache_key=NDAzODE0NTMwNTE3NzYwNDgzNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=BXnnDmam85cQ7kNvwHIyadw&_nc_oc=Ado4GQZ4mt-otCfFHyNhlhCC_97Zl9n8EZB3WhtB9ZZw7sX1GAAarSBhSxmi3sfcWYc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=jNTbO4AkFQ_EFZHgfe_zKQ&_nc_tpa=Q5bMBQKvvoWjZBX0ENiETaR_Oy_jj2YX8ahuOtFbP3d2ZHTQrAfn-8If_ssrwLp11h2i8e_mpQLIMwKi&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQbNnGMLo331hfV7ocM8W0WQL1Q-YxO4lLy_DQwqBCnyjQ&oe=6B3D95E5",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
