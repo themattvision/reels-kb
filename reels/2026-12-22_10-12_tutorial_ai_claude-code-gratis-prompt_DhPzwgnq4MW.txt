@@ -6,8 +6,8 @@ DATA: 2026-12-22
 ORA: 10:12
 
 --- METRICHE ---
-LIKE: 894
-COMMENTI: 2500
+LIKE: 908
+COMMENTI: 2547
 DURATA VIDEO: 41 secondi
 CARATTERI CAPTION: 888
 HASHTAG: #smanettavvento #claudecode #omniroute #intelligenzaartificiale #chatgpt
