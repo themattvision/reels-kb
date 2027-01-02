@@ -10797,14 +10797,20 @@
     "shortcode": "Dhq0QVNx7tY",
     "permalink": "https://www.instagram.com/reel/Dhq0QVNx7tY/",
     "date": "2027-01-01",
-    "category": "altro",
-    "topic": "Analisi del Reel in corso",
-    "hook_text": "",
+    "category": "personale",
+    "topic": "Il tuo smanettone ringrazia la community per aver raggiunto quasi 100.000 follower e promette nuovi contenuti nel 2027",
+    "hook_text": "Si amo quasi 100 mila e tutto questo grazie a voi. Buon 2027 dal vostro smanettone",
     "like_count": 36,
     "comments_count": 3,
-    "duration": 0,
-    "tags": [],
+    "duration": 22,
+    "tags": [
+      "smanettone",
+      "community",
+      "crescita",
+      "2027",
+      "grazie"
+    ],
     "thumbnail_url": "https://scontent-lga3-1.cdninstagram.com/v/t51.82787-15/983425456_18130786072936961_197044687423678508_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NTI5MTQzNDM2NTI3MDg3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=a54f6b&efg=eyJlZmdfdGFnIjoiYmVzdF9pbWFnZV91cmxnZW4uQ0xJUFMuQzMifQ%3D%3D&_nc_ohc=Aer17k51iqcQ7kNvwH6v_jl&_nc_oc=AdqpbUN4IA1J1wD5Az9YxoMFmN7MWZ5Lf895yH0z6-J9wpaCWHjourfreJA6AeyaSgA&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&edm=ANo9K5cEAAAA&_nc_gid=MjWSqgGXxzy4q8-lRHE2dA&_nc_tpa=Q5bMBQKzbof-LE2TMq02BiEQsJEm6D7aSn_eoM8ibUs4n-5MYfFRaMmdu1L_QxK3PhkutkYVFAFgAi1D&_nc_ct=FQQlBhUKLDwVChUOAAAA&oh=00_AQYYNjxBxUK9aSAlwVSmofLm9zCztWFU-Vzk7iZIBdfF7g&oe=6B3EE2B9",
-    "analysis_status": "metadata-only"
+    "analysis_status": "complete"
   }
 ]
