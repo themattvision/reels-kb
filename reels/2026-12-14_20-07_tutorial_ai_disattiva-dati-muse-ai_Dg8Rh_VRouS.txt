@@ -6,8 +6,8 @@ DATA: 2026-12-14
 ORA: 20:07
 
 --- METRICHE ---
-LIKE: 3456
-COMMENTI: 339
+LIKE: 3494
+COMMENTI: 346
 DURATA VIDEO: 36 secondi
 CARATTERI CAPTION: 835
 HASHTAG: #muse #meta #intelligenzaartificiale #privacy #smanettone
