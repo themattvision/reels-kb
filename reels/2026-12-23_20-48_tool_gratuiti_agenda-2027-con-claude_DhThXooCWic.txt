@@ -7,7 +7,7 @@ ORA: 20:48
 
 --- METRICHE ---
 LIKE: 175
-COMMENTI: 636
+COMMENTI: 644
 DURATA VIDEO: 24 secondi
 CARATTERI CAPTION: 663
 HASHTAG: #smanettavvento #agenda2027 #claude #organizzazione #intelligenzaartificiale
